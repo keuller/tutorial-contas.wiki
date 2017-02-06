@@ -1,4 +1,4 @@
-# Welcome to the tutorial-contas wiki!
+# Tutorial-contas Wiki!
 
 * Yarn (Gerenciador de Pacote)
 * json-server (API Server)
